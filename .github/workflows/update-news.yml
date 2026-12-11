@@ -1,0 +1,36 @@
+name: Actualizar noticias cada 2 horas
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Actualizar news.json
+        run: node scripts/update-news.mjs
+
+      - name: Guardar cambios en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet assets/data/news.json; then
+            echo "Sin cambios en news.json"
+          else
+            git add assets/data/news.json
+            git commit -m "chore: actualizar noticias (auto 2h)"
+            git push
+          fi
