@@ -673,18 +673,34 @@ section {
   transform: scale(1.07);
 }
 
+/* FOOTER DISCRETO */
 footer {
   border-top: 1px solid var(--border);
   text-align: center;
-  padding: 1.75rem 1rem 4.5rem;
+  padding: 1.25rem 1rem 3.5rem;
   color: var(--text-muted);
-  font-size: 0.9rem;
+  font-size: 0.82rem;
+  opacity: 0.85;
   margin-top: 2rem;
 }
 
+.footer-brand {
+  color: var(--text-muted);
+}
+
+.footer-sep {
+  margin: 0 0.45rem;
+  color: var(--text-muted);
+}
+
 .footer-link {
-  color: var(--accent);
+  color: var(--text-muted);
   text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: var(--accent);
 }
 
 /* MEDIA QUERIES PARA MÓVILES Y TABLETS */
