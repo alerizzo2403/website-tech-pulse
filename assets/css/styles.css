@@ -171,10 +171,10 @@ header {
   overflow: hidden;
   border-radius: 20px;
   border: 1px solid var(--border);
-  background-color: #090d16;
+  background-color: #0f172a;
   padding: 3.75rem 1.75rem;
   text-align: center;
-  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
 }
 
 .hero-code-bg {
@@ -190,9 +190,9 @@ header {
   align-items: center;
   justify-content: flex-start;
   padding: 1.5rem;
-  filter: blur(5px);
-  -webkit-filter: blur(5px);
-  opacity: 0.34;
+  filter: blur(3.5px);
+  -webkit-filter: blur(3.5px);
+  opacity: 0.68;
 }
 
 .hero-banner::after {
@@ -204,16 +204,16 @@ header {
   left: 0;
   z-index: 1;
   pointer-events: none;
-  background: radial-gradient(circle at center, rgba(9, 13, 22, 0.52) 0%, rgba(9, 13, 22, 0.86) 100%);
+  background: radial-gradient(circle at center, rgba(15, 23, 42, 0.32) 0%, rgba(9, 13, 22, 0.62) 100%);
 }
 
 .hero-code-bg pre {
   margin: 0;
   width: 100%;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: clamp(0.82rem, 1.45vw, 1rem);
+  font-size: clamp(0.84rem, 1.45vw, 1.02rem);
   line-height: 1.55;
-  color: #7dd3fc;
+  color: #38bdf8;
   text-align: left;
   white-space: pre-wrap;
   word-break: break-word;
@@ -227,9 +227,9 @@ header {
 
 .hero .hero-tag {
   display: inline-block;
-  background: rgba(9, 13, 22, 0.78);
+  background: rgba(9, 13, 22, 0.82);
   color: var(--accent);
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  border: 1px solid rgba(56, 189, 248, 0.45);
   padding: 0.32rem 0.9rem;
   border-radius: 999px;
   font-size: 0.8rem;
@@ -243,15 +243,15 @@ header {
   line-height: 1.18;
   font-weight: 800;
   margin-bottom: 1rem;
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.75);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
 }
 
 .hero p {
   max-width: 750px;
   margin: 0 auto 2rem;
-  color: #cbd5e1;
+  color: #e2e8f0;
   font-size: clamp(0.96rem, 2vw, 1.06rem);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.9);
 }
 
 .hero-actions {
