@@ -76,7 +76,37 @@
 
   <header>
     <div class="nav-wrap">
-      <a href="#" class="brand">⚡ TechPulse</a>
+      <a href="https://alerizzo2403.github.io/website-tech-pulse/#" class="brand" aria-label="TechPulse inicio">
+        <svg class="brand-mark" viewBox="0 0 48 34" width="38" height="27" aria-hidden="true">
+          <polyline
+            points="3,18 11,18 16,8 22,27 29,6 35,19 45,19"
+            fill="none"
+            stroke="#29d8ff"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <polyline
+            points="12,21 17,28 22,19"
+            fill="none"
+            stroke="#7dd3fc"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <polyline
+            points="29,16 34,9 39,16"
+            fill="none"
+            stroke="#bae6fd"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="17" cy="28" r="2.2" fill="#29d8ff" />
+          <circle cx="34" cy="9" r="2.2" fill="#29d8ff" />
+        </svg>
+        <span class="brand-name"><span class="brand-tech">TECH</span><span class="brand-pulse">PULSE</span></span>
+      </a>
 
       <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="navMenu">
         ☰ Menú
@@ -115,10 +145,10 @@
               </a>
             </div>
           </li>
-          <li><a href="#mision-vision">Misión y Visión</a></li>
-          <li><a href="#noticias">Noticias</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="https://alerizzo2403.github.io/website-tech-pulse/#mision-vision">Misión y Visión</a></li>
+          <li><a href="https://alerizzo2403.github.io/website-tech-pulse/#noticias">Noticias</a></li>
+          <li><a href="https://alerizzo2403.github.io/website-tech-pulse/#faq">FAQ</a></li>
+          <li><a href="https://alerizzo2403.github.io/website-tech-pulse/#contacto">Contacto</a></li>
         </ul>
       </nav>
     </div>
@@ -129,6 +159,7 @@
       <div class="hero-banner">
         <div class="hero-code-bg" aria-hidden="true">
           <pre>const techPulse = {
+  brand: "TECH PULSE",
   services: ["Web Sites", "Hosting", "Sistemas a Medida", "Consultoría", "Publicidad", "Gestión de Redes"],
   architecture: "modular-scalable",
   uptime: "99.9%",
@@ -145,10 +176,10 @@ async function provisionSystem(clientConfig) {
           <span class="hero-tag">Sitios Web • Hosting • Sistemas • Consultoría • Publicidad y Redes</span>
           <h1>Soluciones informáticas y digitales diseñadas a medida de tu empresa</h1>
           <p>
-            En <strong>TechPulse</strong> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
+            En <span class="inline-brand"><span class="brand-tech">TECH</span><span class="brand-pulse">PULSE</span></span> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
           </p>
           <div class="hero-actions">
-            <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
+            <a href="https://alerizzo2403.github.io/website-tech-pulse/#contacto" class="btn-primary">Solicitar presupuesto</a>
             <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-wa">
               <span>💬 WhatsApp 11 5954-0100</span>
             </a>
@@ -306,8 +337,12 @@ async function provisionSystem(clientConfig) {
               <span>WhatsApp: 11 5954-0100</span>
             </a>
 
-            <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="contact-link">
-              <span>📸</span>
+            <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="contact-link" aria-label="Perfil de Instagram @tech.pulse2027">
+              <svg class="ig-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" />
+                <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" />
+              </svg>
               <span>Instagram: @tech.pulse2027</span>
             </a>
 
@@ -367,9 +402,16 @@ async function provisionSystem(clientConfig) {
   </a>
 
   <footer>
-    <span class="footer-brand">TechPulse © 2026</span>
+    <span class="footer-brand"><span class="brand-tech">TECH</span><span class="brand-pulse">PULSE</span> © 2026</span>
     <span class="footer-sep">·</span>
-    <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="footer-link">@tech.pulse2027</a>
+    <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Instagram @tech.pulse2027">
+      <svg class="ig-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2" />
+        <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor" />
+      </svg>
+      <span>@tech.pulse2027</span>
+    </a>
   </footer>
 
   <script src="assets/js/ui.js" defer></script>
