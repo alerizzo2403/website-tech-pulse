@@ -1,753 +1,378 @@
-:root {
-  --bg-main: #090d16;
-  --bg-card: #111827;
-  --bg-card-hover: #172033;
-  --accent: #38bdf8;
-  --accent-2: #818cf8;
-  --whatsapp: #25d366;
-  --success: #10b981;
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --border: #1e293b;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-}
-
-html {
-  scroll-behavior: smooth;
-  overflow-x: hidden;
-}
-
-body {
-  background-color: var(--bg-main);
-  color: var(--text-main);
-  line-height: 1.6;
-  overflow-x: hidden;
-  min-width: 0;
-}
-
-img, svg, iframe {
-  max-width: 100%;
-}
-
-/* NAVBAR RESPONSIVE Y MENÚ SERVICIOS */
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(9, 13, 22, 0.94);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-}
-
-.nav-wrap {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0.85rem 1.25rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.brand {
-  font-size: 1.4rem;
-  font-weight: 800;
-  text-decoration: none;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  white-space: nowrap;
-}
-
-.mobile-menu-btn {
-  display: none;
-  background: var(--bg-card);
-  color: var(--text-main);
-  border: 1px solid var(--border);
-  padding: 0.48rem 0.8rem;
-  border-radius: 10px;
-  font-size: 0.95rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.nav-menu {
-  display: flex;
-  align-items: center;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  list-style: none;
-  flex-wrap: wrap;
-}
-
-.nav-links a,
-.dropdown-btn {
-  color: var(--text-main);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.95rem;
-  background: none;
-  border: none;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.4rem 0.2rem;
-  transition: color 0.2s;
-}
-
-.nav-links a:hover,
-.dropdown-btn:hover {
-  color: var(--accent);
-}
-
-.dropdown {
-  position: relative;
-}
-
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  margin-top: 0.5rem;
-  min-width: 295px;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 0.6rem;
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
-  z-index: 1200;
-}
-
-.dropdown.open .dropdown-menu {
-  display: block;
-}
-
-.dropdown-item {
-  display: block;
-  padding: 0.65rem 0.8rem;
-  border-radius: 10px;
-  text-decoration: none;
-  color: var(--text-main);
-  transition: background 0.2s;
-}
-
-.dropdown-item:hover {
-  background: var(--bg-card-hover);
-}
-
-.dropdown-item strong {
-  display: block;
-  font-size: 0.92rem;
-  color: var(--accent);
-}
-
-.dropdown-item span {
-  display: block;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-}
-
-/* HERO */
-.hero {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 3.5rem 1.25rem 2.25rem;
-  text-align: center;
-}
-
-.hero-tag {
-  display: inline-block;
-  background: rgba(56, 189, 248, 0.12);
-  color: var(--accent);
-  border: 1px solid rgba(56, 189, 248, 0.3);
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-
-.hero h1 {
-  font-size: clamp(1.85rem, 4.5vw, 3.1rem);
-  line-height: 1.18;
-  font-weight: 800;
-  margin-bottom: 1rem;
-}
-
-.hero p {
-  max-width: 750px;
-  margin: 0 auto 2rem;
-  color: var(--text-muted);
-  font-size: clamp(0.96rem, 2vw, 1.06rem);
-}
-
-.hero-actions {
-  display: flex;
-  justify-content: center;
-  gap: 0.85rem;
-  flex-wrap: wrap;
-}
-
-.btn-primary {
-  background: linear-gradient(90deg, #0284c7, var(--accent));
-  color: #090d16;
-  font-weight: 700;
-  text-decoration: none;
-  padding: 0.8rem 1.35rem;
-  border-radius: 10px;
-  transition: transform 0.2s, opacity 0.2s;
-}
-
-.btn-primary:hover {
-  transform: translateY(-2px);
-  opacity: 0.95;
-}
-
-.btn-wa {
-  background: rgba(37, 211, 102, 0.14);
-  color: #4ade80;
-  border: 1px solid rgba(37, 211, 102, 0.45);
-  font-weight: 700;
-  text-decoration: none;
-  padding: 0.8rem 1.3rem;
-  border-radius: 10px;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  transition: background 0.2s;
-}
-
-.btn-wa:hover {
-  background: rgba(37, 211, 102, 0.24);
-}
-
-/* SECCIONES */
-section {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 2.75rem 1.25rem;
-}
-
-.section-title {
-  font-size: clamp(1.45rem, 3.2vw, 1.85rem);
-  font-weight: 800;
-  margin-bottom: 0.45rem;
-}
-
-.section-sub {
-  color: var(--text-muted);
-  margin-bottom: 1.85rem;
-  font-size: 0.96rem;
-}
-
-/* SERVICIOS */
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.2rem;
-}
-
-.service-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 1.45rem;
-  transition: transform 0.25s, border-color 0.25s;
-}
-
-.service-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-}
-
-.service-icon {
-  font-size: 1.7rem;
-  margin-bottom: 0.7rem;
-}
-
-.service-card h3 {
-  font-size: 1.12rem;
-  margin-bottom: 0.45rem;
-  color: #fff;
-}
-
-.service-card p {
-  font-size: 0.91rem;
-  color: var(--text-muted);
-}
-
-/* MISIÓN Y VISIÓN */
-.mv-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-  gap: 1.3rem;
-}
-
-.mv-card {
-  background: linear-gradient(145deg, rgba(56, 189, 248, 0.08), rgba(129, 140, 248, 0.06));
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 1.65rem;
-}
-
-.mv-card h3 {
-  color: var(--accent);
-  font-size: 1.2rem;
-  margin-bottom: 0.6rem;
-}
-
-.mv-card p {
-  color: var(--text-main);
-  font-size: 0.95rem;
-}
-
-/* NOTICIAS FRESCAS */
-.news-topbar {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 0.95rem 1.15rem;
-  margin-bottom: 1.15rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.news-status {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 0.84rem;
-  color: var(--text-muted);
-}
-
-.badge-2h {
-  background: rgba(16, 185, 129, 0.15);
-  color: var(--success);
-  border: 1px solid rgba(16, 185, 129, 0.35);
-  padding: 0.2rem 0.65rem;
-  border-radius: 999px;
-  font-weight: 700;
-  font-size: 0.76rem;
-}
-
-.news-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.15rem;
-}
-
-.filter-btn {
-  background: var(--bg-card);
-  color: var(--text-main);
-  border: 1px solid var(--border);
-  padding: 0.5rem 0.85rem;
-  border-radius: 10px;
-  cursor: pointer;
-  font-size: 0.86rem;
-  font-weight: 600;
-  transition: all 0.2s;
-}
-
-.filter-btn:hover,
-.filter-btn.active {
-  background: rgba(56, 189, 248, 0.16);
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.news-search {
-  width: 100%;
-  padding: 0.75rem 1rem;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  color: var(--text-main);
-  font-size: 0.95rem;
-  margin-bottom: 1.3rem;
-  outline: none;
-}
-
-.news-search:focus {
-  border-color: var(--accent);
-}
-
-.news-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
-  gap: 1.2rem;
-}
-
-.news-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 1.3rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 0.8rem;
-  transition: transform 0.25s, border-color 0.25s;
-}
-
-.news-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-}
-
-.news-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.78rem;
-  color: var(--text-muted);
-}
-
-.news-cat {
-  background: rgba(129, 140, 248, 0.16);
-  color: #a5b4fc;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  font-weight: 700;
-}
-
-.news-card h3 {
-  font-size: 1.06rem;
-  color: #fff;
-  line-height: 1.35;
-  margin-top: 0.65rem;
-}
-
-.news-card p {
-  font-size: 0.89rem;
-  color: var(--text-muted);
-}
-
-.news-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.8rem;
-  color: var(--accent);
-  font-weight: 600;
-  padding-top: 0.5rem;
-  border-top: 1px solid var(--border);
-}
-
-.news-empty {
-  color: var(--text-muted);
-  grid-column: 1 / -1;
-  text-align: center;
-  padding: 1.5rem;
-}
-
-.btn-mini {
-  background: #1e293b;
-  color: var(--text-main);
-  border: 1px solid var(--border);
-  padding: 0.42rem 0.8rem;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 0.82rem;
-  font-weight: 600;
-}
-
-.btn-mini:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-/* FAQ */
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.faq-item {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  overflow: hidden;
-}
-
-.faq-question {
-  width: 100%;
-  background: none;
-  border: none;
-  color: var(--text-main);
-  padding: 1.05rem 1.2rem;
-  text-align: left;
-  font-size: 0.96rem;
-  font-weight: 700;
-  cursor: pointer;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-}
-
-.faq-question:hover {
-  color: var(--accent);
-}
-
-.faq-answer {
-  display: none;
-  padding: 0 1.2rem 1.1rem;
-  color: var(--text-muted);
-  font-size: 0.91rem;
-}
-
-.faq-item.open .faq-answer {
-  display: block;
-}
-
-.faq-item.open .faq-sign {
-  transform: rotate(45deg);
-  color: var(--accent);
-}
-
-.faq-sign {
-  font-size: 1.25rem;
-  transition: transform 0.2s;
-  flex-shrink: 0;
-}
-
-/* CONTACTO Y FORMULARIO */
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.4rem;
-  align-items: start;
-}
-
-.contact-info-box,
-.contact-form-box {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 1.5rem;
-}
-
-.contact-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-  margin-top: 1rem;
-}
-
-.contact-link {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.82rem 1rem;
-  border-radius: 12px;
-  background: var(--bg-main);
-  border: 1px solid var(--border);
-  color: var(--text-main);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 0.92rem;
-  word-break: break-word;
-  transition: border-color 0.2s;
-}
-
-.contact-link:hover {
-  border-color: var(--accent);
-}
-
-.wa-symbol {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--whatsapp);
-  color: #090d16;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 900;
-  font-size: 0.9rem;
-  flex-shrink: 0;
-}
-
-.hp-field {
-  position: absolute;
-  left: -9999px;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.form-group {
-  margin-bottom: 0.95rem;
-}
-
-.form-group label {
-  display: block;
-  font-size: 0.88rem;
-  font-weight: 600;
-  margin-bottom: 0.38rem;
-  color: var(--text-main);
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 0.72rem 0.9rem;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: var(--bg-main);
-  color: var(--text-main);
-  font-size: 0.94rem;
-  outline: none;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  border-color: var(--accent);
-}
-
-.btn-submit {
-  width: 100%;
-  padding: 0.85rem;
-  border: none;
-  border-radius: 10px;
-  background: linear-gradient(90deg, #0284c7, var(--accent));
-  color: #090d16;
-  font-weight: 800;
-  font-size: 0.98rem;
-  cursor: pointer;
-  transition: opacity 0.2s;
-}
-
-.btn-submit:hover {
-  opacity: 0.92;
-}
-
-.form-note {
-  margin-top: 0.75rem;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-/* BOTÓN FLOTANTE WHATSAPP */
-.wa-float {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: var(--whatsapp);
-  color: #090d16;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  font-size: 1.4rem;
-  font-weight: 900;
-  box-shadow: 0 10px 24px rgba(37, 211, 102, 0.35);
-  z-index: 1500;
-  transition: transform 0.2s;
-}
-
-.wa-float:hover {
-  transform: scale(1.07);
-}
-
-/* FOOTER DISCRETO */
-footer {
-  border-top: 1px solid var(--border);
-  text-align: center;
-  padding: 1.25rem 1rem 3.5rem;
-  color: var(--text-muted);
-  font-size: 0.82rem;
-  opacity: 0.85;
-  margin-top: 2rem;
-}
-
-.footer-brand {
-  color: var(--text-muted);
-}
-
-.footer-sep {
-  margin: 0 0.45rem;
-  color: var(--text-muted);
-}
-
-.footer-link {
-  color: var(--text-muted);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.footer-link:hover {
-  color: var(--accent);
-}
-
-/* MEDIA QUERIES PARA MÓVILES Y TABLETS */
-@media (max-width: 768px) {
-  .mobile-menu-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-  }
-
-  .nav-menu {
-    display: none;
-    width: 100%;
-    padding-top: 0.65rem;
-    border-top: 1px solid var(--border);
-  }
-
-  .nav-menu.open {
-    display: block;
-  }
-
-  .nav-links {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.45rem;
-  }
-
-  .nav-links a,
-  .dropdown-btn {
-    width: 100%;
-    justify-content: space-between;
-    padding: 0.55rem 0.25rem;
-  }
-
-  .dropdown-menu {
-    position: static;
-    box-shadow: none;
-    margin-top: 0.25rem;
-    min-width: 0;
-    width: 100%;
-  }
-
-  .hero {
-    padding: 2.5rem 1rem 1.75rem;
-  }
-
-  section {
-    padding: 2.25rem 1rem;
-  }
-}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Seguridad para hosting estático -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self' https:; script-src 'self' https://formsubmit.co; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co;"
+  />
+
+  <!-- SEO principal -->
+  <title>TechPulse | Servicios Informáticos, Sistemas a Medida, Redes y Noticias</title>
+  <meta
+    name="description"
+    content="TechPulse: gestión de sitios web, hosting, sistemas a medida, consultoría IT, publicidad digital, gestión de redes y noticias actualizadas cada 2 horas sobre tecnología, cripto y juegos."
+  />
+  <meta
+    name="keywords"
+    content="servicios informaticos, sistemas a medida, gestion de sitios web, hosting, consultoria IT, publicidad digital, gestion de redes sociales, noticias tecnologia, criptomonedas, videojuegos, TechPulse"
+  />
+  <link rel="canonical" href="https://alerizzo2403.github.io/website-tech-pulse/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="TechPulse" />
+  <meta property="og:title" content="TechPulse | Servicios Informáticos, Sistemas a Medida y Redes" />
+  <meta
+    property="og:description"
+    content="Soluciones IT a medida, sitios web, hosting, publicidad, redes sociales y noticias frescas actualizadas cada 2 horas."
+  />
+  <meta property="og:url" content="https://alerizzo2403.github.io/website-tech-pulse/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TechPulse | Servicios Informáticos y Sistemas a Medida" />
+  <meta
+    name="twitter:description"
+    content="Gestión web, hosting, sistemas a medida, consultoría, publicidad, redes y noticias cada 2 horas."
+  />
+
+  <!-- Datos estructurados JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "TechPulse",
+      "url": "https://alerizzo2403.github.io/website-tech-pulse/",
+      "email": "tech.pulse_2027@gmail.com",
+      "telephone": "+54-9-11-5954-0100",
+      "sameAs": [
+        "https://www.instagram.com/tech.pulse2027/"
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "serviceType": [
+        "Web Sites",
+        "Hosting",
+        "Sistemas a Medida",
+        "Consultoría",
+        "Publicidad",
+        "Gestión de Redes"
+      ]
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">⚡ TechPulse</a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="navMenu">
+        ☰ Menú
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li class="dropdown" id="servicesDropdown">
+            <button type="button" class="dropdown-btn" id="servicesBtn" aria-expanded="false">
+              Servicios <span>▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#srv-websites" class="dropdown-item">
+                <strong>Web Sites</strong>
+                <span>Diseño, gestión y mantenimiento de sitios web.</span>
+              </a>
+              <a href="#srv-hosting" class="dropdown-item">
+                <strong>Hosting</strong>
+                <span>Alojamiento estable, dominios y soporte continuo.</span>
+              </a>
+              <a href="#srv-sistemas" class="dropdown-item">
+                <strong>Sistemas a Medida</strong>
+                <span>Soluciones adaptadas a tus procesos y flujos.</span>
+              </a>
+              <a href="#srv-consultoria" class="dropdown-item">
+                <strong>Consultoría</strong>
+                <span>Asesoramiento técnico, mejora y arquitectura.</span>
+              </a>
+              <a href="#srv-publicidad" class="dropdown-item">
+                <strong>Publicidad</strong>
+                <span>Campañas digitales segmentadas y medición de resultados.</span>
+              </a>
+              <a href="#srv-redes" class="dropdown-item">
+                <strong>Gestión de Redes</strong>
+                <span>Planificación, publicación y administración de canales sociales.</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="#mision-vision">Misión y Visión</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-banner">
+        <div class="hero-code-bg" aria-hidden="true">
+          <pre><code>const techPulse = {
+  services: ["Web Sites", "Hosting", "Sistemas a Medida", "Consultoría", "Publicidad", "Gestión de Redes"],
+  architecture: "modular-scalable",
+  uptime: "99.9%",
+  deploy: () =&gt; runWorkflow("auto-2h")
+};
+
+async function provisionSystem(clientConfig) {
+  const stack = await resolveArchitecture(clientConfig);
+  return deployService(stack, { monitoring: true, security: "strict" });
+}</code></pre>
+        </div>
+        <div class="hero-content">
+          <span class="hero-tag">Sitios Web • Hosting • Sistemas • Consultoría • Publicidad y Redes</span>
+          <h1>Soluciones informáticas y digitales diseñadas a medida de tu empresa</h1>
+          <p>
+            En <strong>TechPulse</strong> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
+            <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <span>💬 WhatsApp 11 5954-0100</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-sub">Infraestructura, desarrollo a medida, marketing y presencia digital alineados a tu operación.</p>
+
+      <div class="services-grid">
+        <article id="srv-websites" class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Web Sites</h3>
+          <p>Creación, administración, actualización de contenido, optimización y gestión integral de sitios web claros, rápidos y adaptables a cualquier dispositivo.</p>
+        </article>
+
+        <article id="srv-hosting" class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Hosting</h3>
+          <p>Configuración, monitoreo, copias de seguridad y soporte de alojamiento web para mantener tus proyectos en línea con estabilidad y buen rendimiento.</p>
+        </article>
+
+        <article id="srv-sistemas" class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Sistemas a Medida</h3>
+          <p>Desarrollo y ajuste de herramientas y aplicaciones pensadas específicamente para las necesidades, reglas y procesos reales de tu organización.</p>
+        </article>
+
+        <article id="srv-consultoria" class="service-card">
+          <div class="service-icon">🧭</div>
+          <h3>Consultoría</h3>
+          <p>Diagnóstico técnico, planificación de mejoras, organización de flujos digitales y acompañamiento estratégico para tomar decisiones informadas.</p>
+        </article>
+
+        <article id="srv-publicidad" class="service-card">
+          <div class="service-icon">📣</div>
+          <h3>Publicidad</h3>
+          <p>Diseño, segmentación, optimización y seguimiento de campañas de publicidad digital orientadas a captar clientes, posicionar marcas y maximizar el retorno.</p>
+        </article>
+
+        <article id="srv-redes" class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Gestión de Redes</h3>
+          <p>Manejo integral de redes sociales: calendario editorial, redacción, piezas visuales, publicación constante y atención de comunidad con coherencia de marca.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="mision-vision">
+      <h2 class="section-title">Misión y Visión</h2>
+      <p class="section-sub">Arquitectura, continuidad operativa y evolución tecnológica para el entorno empresarial.</p>
+
+      <div class="mv-grid">
+        <div class="mv-card">
+          <h3>Misión</h3>
+          <p>
+            Diseñar, administrar y mantener soluciones informáticas y digitales a medida —en aplicaciones web, infraestructura de hosting, sistemas internos, arquitectura de procesos, publicidad y gestión de redes— orientadas a mejorar la eficiencia operativa, la disponibilidad, la visibilidad y la seguridad de las empresas mediante código limpio, flujos automatizados y soporte técnico especializado.
+          </p>
+        </div>
+
+        <div class="mv-card">
+          <h3>Visión</h3>
+          <p>
+            Consolidarnos como un socio tecnológico estratégico para empresas y organizaciones, impulsando entornos digitales escalables, resilientes y alineados con sus objetivos de negocio a través de ingeniería de software aplicada, buenas prácticas de calidad, estrategia digital y consultoría técnica continua.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias">
+      <h2 class="section-title">Noticias Frescas: Tecnología, Cripto y Juegos</h2>
+      <p class="section-sub">Feed curado con ciclo de actualización automática cada 2 horas.</p>
+
+      <div class="news-topbar">
+        <div class="news-status">
+          <span class="badge-2h">● Auto 2h</span>
+          <span id="lastSyncLabel">Última actualización: en curso</span>
+          <span id="nextSyncLabel">• Próxima actualización automática: cada 2h</span>
+        </div>
+        <button type="button" class="btn-mini" id="forceSyncBtn">↻ Actualizar ahora</button>
+      </div>
+
+      <div class="news-filters" id="newsFilters">
+        <button type="button" class="filter-btn active" data-filter="todas">Todas</button>
+        <button type="button" class="filter-btn" data-filter="avances">🚀 Avances Tecnológicos</button>
+        <button type="button" class="filter-btn" data-filter="cripto">🪙 Criptomonedas</button>
+        <button type="button" class="filter-btn" data-filter="juegos">🎮 Juegos</button>
+      </div>
+
+      <input type="text" id="newsSearch" class="news-search" placeholder="Buscar en noticias frescas de tecnología, cripto o juegos..." />
+
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title">Preguntas Frecuentes (FAQ)</h2>
+      <p class="section-sub">Respuestas rápidas sobre cómo trabajamos en cada área.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Pueden desarrollar un sistema a medida si ya tenemos procesos o planillas funcionando?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Sí. Analizamos los flujos actuales, los puntos de fricción y las reglas de negocio para construir o adaptar herramientas que ordenen datos, reduzcan tareas manuales y crezcan con tu operación.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Qué incluye la gestión de sitios web y el servicio de hosting?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Incluye configuración de alojamiento, certificados y respaldos, monitoreo de disponibilidad, mantenimiento técnico y actualizaciones de contenido para evitar caídas o problemas operativos.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Cómo trabajan la publicidad digital y la gestión de redes?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Definimos objetivos claros, segmentación de audiencia, calendario de publicaciones y piezas alineadas a tu marca, realizando seguimiento y ajustes periódicos según el rendimiento de las campañas.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Cada cuánto se actualizan las noticias de tecnología, cripto y juegos?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            El bloque de noticias está configurado para actualizarse automáticamente cada 2 horas, y también podés forzar una actualización manual desde el botón correspondiente.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-sub">Escribinos por el canal que prefieras o completá el formulario.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info-box">
+          <h3>Canales directos</h3>
+          <div class="contact-list">
+            <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20me%20comunico%20desde%20la%20web." target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="wa-symbol">W</span>
+              <span>WhatsApp: 11 5954-0100</span>
+            </a>
+
+            <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span>📸</span>
+              <span>Instagram: @tech.pulse2027</span>
+            </a>
+
+            <a href="mailto:tech.pulse_2027@gmail.com" class="contact-link">
+              <span>✉️</span>
+              <span>tech.pulse_2027@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <h3>Formulario de contacto</h3>
+          <form id="contactForm" action="https://formsubmit.co/tech.pulse_2027@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nueva consulta desde TechPulse Web" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" />
+
+            <div class="form-group">
+              <label for="nombre">Nombre y apellido</label>
+              <input type="text" id="nombre" name="nombre" required maxlength="100" placeholder="Tu nombre" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Tu correo electrónico</label>
+              <input type="email" id="email" name="email" required maxlength="150" placeholder="tunombre@correo.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="Web Sites">Web Sites</option>
+                <option value="Hosting">Hosting</option>
+                <option value="Sistemas a Medida">Sistemas a Medida</option>
+                <option value="Consultoría">Consultoría</option>
+                <option value="Publicidad">Publicidad</option>
+                <option value="Gestión de Redes">Gestión de Redes</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required maxlength="2000" placeholder="Contanos qué necesitás..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar consulta</button>
+            <p class="form-note">
+              Al enviar por primera vez desde el sitio publicado, FormSubmit enviará un correo de confirmación a <strong>tech.pulse_2027@gmail.com</strong> para activar las entregas.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Contactar por WhatsApp">
+    W
+  </a>
+
+  <footer>
+    <span class="footer-brand">TechPulse © 2026</span>
+    <span class="footer-sep">·</span>
+    <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="footer-link">@tech.pulse2027</a>
+  </footer>
+
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/news.js" defer></script>
+  <script src="assets/js/contact.js" defer></script>
+</body>
+</html>
