@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Seguridad para hosting estático -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self' https:; script-src 'self' https://formsubmit.co; style-src 'self'; img-src 'self' https: data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co;"
+  />
+
+  <!-- SEO principal -->
+  <title>TechPulse | Servicios Informáticos, Sistemas a Medida, Redes y Noticias</title>
+  <meta
+    name="description"
+    content="TechPulse: gestión de sitios web, hosting, sistemas a medida, consultoría IT, publicidad digital, gestión de redes y noticias actualizadas cada 2 horas sobre tecnología, cripto y juegos."
+  />
+  <meta
+    name="keywords"
+    content="servicios informaticos, sistemas a medida, gestion de sitios web, hosting, consultoria IT, publicidad digital, gestion de redes sociales, noticias tecnologia, criptomonedas, videojuegos, TechPulse"
+  />
+  <link rel="canonical" href="https://alerizzo2403.github.io/website-tech-pulse/" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="TechPulse" />
+  <meta property="og:title" content="TechPulse | Servicios Informáticos, Sistemas a Medida y Redes" />
+  <meta
+    property="og:description"
+    content="Soluciones IT a medida, sitios web, hosting, publicidad, redes sociales y noticias frescas actualizadas cada 2 horas."
+  />
+  <meta property="og:url" content="https://alerizzo2403.github.io/website-tech-pulse/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TechPulse | Servicios Informáticos y Sistemas a Medida" />
+  <meta
+    name="twitter:description"
+    content="Gestión web, hosting, sistemas a medida, consultoría, publicidad, redes y noticias cada 2 horas."
+  />
+
+  <!-- Datos estructurados JSON-LD -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "TechPulse",
+      "url": "https://alerizzo2403.github.io/website-tech-pulse/",
+      "email": "tech.pulse_2027@gmail.com",
+      "telephone": "+54-9-11-5954-0100",
+      "sameAs": [
+        "https://www.instagram.com/tech.pulse2027/"
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Argentina"
+      },
+      "serviceType": [
+        "Web Sites",
+        "Hosting",
+        "Sistemas a Medida",
+        "Consultoría",
+        "Publicidad",
+        "Gestión de Redes"
+      ]
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">⚡ TechPulse</a>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="navMenu">
+        ☰ Menú
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li class="dropdown" id="servicesDropdown">
+            <button type="button" class="dropdown-btn" id="servicesBtn" aria-expanded="false">
+              Servicios <span>▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#srv-websites" class="dropdown-item">
+                <strong>Web Sites</strong>
+                <span>Diseño, gestión y mantenimiento de sitios web.</span>
+              </a>
+              <a href="#srv-hosting" class="dropdown-item">
+                <strong>Hosting</strong>
+                <span>Alojamiento estable, dominios y soporte continuo.</span>
+              </a>
+              <a href="#srv-sistemas" class="dropdown-item">
+                <strong>Sistemas a Medida</strong>
+                <span>Soluciones adaptadas a tus procesos y flujos.</span>
+              </a>
+              <a href="#srv-consultoria" class="dropdown-item">
+                <strong>Consultoría</strong>
+                <span>Asesoramiento técnico, mejora y arquitectura.</span>
+              </a>
+              <a href="#srv-publicidad" class="dropdown-item">
+                <strong>Publicidad</strong>
+                <span>Campañas digitales segmentadas y medición de resultados.</span>
+              </a>
+              <a href="#srv-redes" class="dropdown-item">
+                <strong>Gestión de Redes</strong>
+                <span>Planificación, publicación y administración de canales sociales.</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="#mision-vision">Misión y Visión</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="hero-tag">Sitios Web • Hosting • Sistemas • Consultoría • Publicidad y Redes</span>
+      <h1>Soluciones informáticas y digitales diseñadas a medida de tu empresa</h1>
+      <p>
+        En <strong>TechPulse</strong> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
+      </p>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
+        <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-wa">
+          <span>💬 WhatsApp 11 5954-0100</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-sub">Infraestructura, desarrollo a medida, marketing y presencia digital alineados a tu operación.</p>
+
+      <div class="services-grid">
+        <article id="srv-websites" class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Web Sites</h3>
+          <p>Creación, administración, actualización de contenido, optimización y gestión integral de sitios web claros, rápidos y adaptables a cualquier dispositivo.</p>
+        </article>
+
+        <article id="srv-hosting" class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Hosting</h3>
+          <p>Configuración, monitoreo, copias de seguridad y soporte de alojamiento web para mantener tus proyectos en línea con estabilidad y buen rendimiento.</p>
+        </article>
+
+        <article id="srv-sistemas" class="service-card">
+          <div class="service-icon">⚙️</div>
+          <h3>Sistemas a Medida</h3>
+          <p>Desarrollo y ajuste de herramientas y aplicaciones pensadas específicamente para las necesidades, reglas y procesos reales de tu organización.</p>
+        </article>
+
+        <article id="srv-consultoria" class="service-card">
+          <div class="service-icon">🧭</div>
+          <h3>Consultoría</h3>
+          <p>Diagnóstico técnico, planificación de mejoras, organización de flujos digitales y acompañamiento estratégico para tomar decisiones informadas.</p>
+        </article>
+
+        <article id="srv-publicidad" class="service-card">
+          <div class="service-icon">📣</div>
+          <h3>Publicidad</h3>
+          <p>Diseño, segmentación, optimización y seguimiento de campañas de publicidad digital orientadas a captar clientes, posicionar marcas y maximizar el retorno.</p>
+        </article>
+
+        <article id="srv-redes" class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Gestión de Redes</h3>
+          <p>Manejo integral de redes sociales: calendario editorial, redacción, piezas visuales, publicación constante y atención de comunidad con coherencia de marca.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="mision-vision">
+      <h2 class="section-title">Misión y Visión</h2>
+      <p class="section-sub">Arquitectura, continuidad operativa y evolución tecnológica para el entorno empresarial.</p>
+
+      <div class="mv-grid">
+        <div class="mv-card">
+          <h3>Misión</h3>
+          <p>
+            Diseñar, administrar y mantener soluciones informáticas y digitales a medida —en aplicaciones web, infraestructura de hosting, sistemas internos, arquitectura de procesos, publicidad y gestión de redes— orientadas a mejorar la eficiencia operativa, la disponibilidad, la visibilidad y la seguridad de las empresas mediante código limpio, flujos automatizados y soporte técnico especializado.
+          </p>
+        </div>
+
+        <div class="mv-card">
+          <h3>Visión</h3>
+          <p>
+            Consolidarnos como un socio tecnológico estratégico para empresas y organizaciones, impulsando entornos digitales escalables, resilientes y alineados con sus objetivos de negocio a través de ingeniería de software aplicada, buenas prácticas de calidad, estrategia digital y consultoría técnica continua.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="noticias">
+      <h2 class="section-title">Noticias Frescas: Tecnología, Cripto y Juegos</h2>
+      <p class="section-sub">Feed curado con ciclo de actualización automática cada 2 horas.</p>
+
+      <div class="news-topbar">
+        <div class="news-status">
+          <span class="badge-2h">● Auto 2h</span>
+          <span id="lastSyncLabel">Última actualización: en curso</span>
+          <span id="nextSyncLabel">• Próxima actualización automática: cada 2h</span>
+        </div>
+        <button type="button" class="btn-mini" id="forceSyncBtn">↻ Actualizar ahora</button>
+      </div>
+
+      <div class="news-filters" id="newsFilters">
+        <button type="button" class="filter-btn active" data-filter="todas">Todas</button>
+        <button type="button" class="filter-btn" data-filter="avances">🚀 Avances Tecnológicos</button>
+        <button type="button" class="filter-btn" data-filter="cripto">🪙 Criptomonedas</button>
+        <button type="button" class="filter-btn" data-filter="juegos">🎮 Juegos</button>
+      </div>
+
+      <input type="text" id="newsSearch" class="news-search" placeholder="Buscar en noticias frescas de tecnología, cripto o juegos..." />
+
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title">Preguntas Frecuentes (FAQ)</h2>
+      <p class="section-sub">Respuestas rápidas sobre cómo trabajamos en cada área.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Pueden desarrollar un sistema a medida si ya tenemos procesos o planillas funcionando?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Sí. Analizamos los flujos actuales, los puntos de fricción y las reglas de negocio para construir o adaptar herramientas que ordenen datos, reduzcan tareas manuales y crezcan con tu operación.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Qué incluye la gestión de sitios web y el servicio de hosting?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Incluye configuración de alojamiento, certificados y respaldos, monitoreo de disponibilidad, mantenimiento técnico y actualizaciones de contenido para evitar caídas o problemas operativos.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Cómo trabajan la publicidad digital y la gestión de redes?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            Definimos objetivos claros, segmentación de audiencia, calendario de publicaciones y piezas alineadas a tu marca, realizando seguimiento y ajustes periódicos según el rendimiento de las campañas.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>¿Cada cuánto se actualizan las noticias de tecnología, cripto y juegos?</span>
+            <span class="faq-sign">+</span>
+          </button>
+          <div class="faq-answer">
+            El bloque de noticias está configurado para actualizarse automáticamente cada 2 horas, y también podés forzar una actualización manual desde el botón correspondiente.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-sub">Escribinos por el canal que prefieras o completá el formulario.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info-box">
+          <h3>Canales directos</h3>
+          <div class="contact-list">
+            <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20me%20comunico%20desde%20la%20web." target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="wa-symbol">W</span>
+              <span>WhatsApp: 11 5954-0100</span>
+            </a>
+
+            <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span>📸</span>
+              <span>Instagram: @tech.pulse2027</span>
+            </a>
+
+            <a href="mailto:tech.pulse_2027@gmail.com" class="contact-link">
+              <span>✉️</span>
+              <span>tech.pulse_2027@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <h3>Formulario de contacto</h3>
+          <form id="contactForm" action="https://formsubmit.co/tech.pulse_2027@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nueva consulta desde TechPulse Web" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" />
+
+            <div class="form-group">
+              <label for="nombre">Nombre y apellido</label>
+              <input type="text" id="nombre" name="nombre" required maxlength="100" placeholder="Tu nombre" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Tu correo electrónico</label>
+              <input type="email" id="email" name="email" required maxlength="150" placeholder="tunombre@correo.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="Web Sites">Web Sites</option>
+                <option value="Hosting">Hosting</option>
+                <option value="Sistemas a Medida">Sistemas a Medida</option>
+                <option value="Consultoría">Consultoría</option>
+                <option value="Publicidad">Publicidad</option>
+                <option value="Gestión de Redes">Gestión de Redes</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required maxlength="2000" placeholder="Contanos qué necesitás..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar consulta</button>
+            <p class="form-note">
+              Al enviar por primera vez desde el sitio publicado, FormSubmit enviará un correo de confirmación a <strong>tech.pulse_2027@gmail.com</strong> para activar las entregas.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Contactar por WhatsApp">
+    W
+  </a>
+
+  <footer>
+    TechPulse © 2026 — <a href="https://www.instagram.com/tech.pulse2027/" target="_blank" rel="noopener noreferrer" class="footer-link">@tech.pulse2027</a>
+  </footer>
+
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/news.js" defer></script>
+  <script src="assets/js/contact.js" defer></script>
+</body>
+</html>
