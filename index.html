@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -11,7 +12,7 @@
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self' https:; script-src 'self' https://formsubmit.co; style-src 'self'; img-src 'self' https: data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co;"
+    content="default-src 'self' https:; script-src 'self' https://formsubmit.co; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co;"
   />
 
   <!-- SEO principal -->
@@ -126,16 +127,33 @@
 
   <main>
     <section class="hero">
-      <span class="hero-tag">Sitios Web • Hosting • Sistemas • Consultoría • Publicidad y Redes</span>
-      <h1>Soluciones informáticas y digitales diseñadas a medida de tu empresa</h1>
-      <p>
-        En <strong>TechPulse</strong> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
-      </p>
-      <div class="hero-actions">
-        <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
-        <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-wa">
-          <span>💬 WhatsApp 11 5954-0100</span>
-        </a>
+      <div class="hero-banner">
+        <div class="hero-code-bg" aria-hidden="true">
+          <pre><code>const techPulse = {
+  services: ["Web Sites", "Hosting", "Sistemas a Medida", "Consultoría", "Publicidad", "Gestión de Redes"],
+  architecture: "modular-scalable",
+  uptime: "99.9%",
+  deploy: () =&gt; runWorkflow("auto-2h")
+};
+
+async function provisionSystem(clientConfig) {
+  const stack = await resolveArchitecture(clientConfig);
+  return deployService(stack, { monitoring: true, security: "strict" });
+}</code></pre>
+        </div>
+        <div class="hero-content">
+          <span class="hero-tag">Sitios Web • Hosting • Sistemas • Consultoría • Publicidad y Redes</span>
+          <h1>Soluciones informáticas y digitales diseñadas a medida de tu empresa</h1>
+          <p>
+            En <strong>TechPulse</strong> gestionamos sitios web, infraestructura de hosting, sistemas a medida, consultoría técnica, campañas de publicidad y manejo de redes sociales con enfoque profesional y continuo.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn-primary">Solicitar presupuesto</a>
+            <a href="https://wa.me/5491159540100?text=Hola%20TechPulse%2C%20quiero%20consultar%20por%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <span>💬 WhatsApp 11 5954-0100</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
